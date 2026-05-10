@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" prefHeight="688.0" prefWidth="340.0" spacing="30.0" style="-fx-background-color: #C8FFC0;" stylesheets="@../css/style.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.firstapp.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <ImageView fx:id="logo" fitHeight="78.0" fitWidth="270.0" pickOnBounds="true" preserveRatio="true" smooth="false">
+      <image>
+         <Image url="@../imagenes/ShopList1.png" />
+      </image>
+   </ImageView>
+   <VBox alignment="CENTER">
+      <children>
+         <HBox alignment="CENTER" prefHeight="41.0" prefWidth="300.0" spacing="25.0" style="-fx-background-color: #FFFFFF; -fx-background-radius: 25px;">
+            <children>
+               <ImageView fitHeight="33.0" fitWidth="33.0" pickOnBounds="true" preserveRatio="true">
+                  <image>
+                     <Image url="@../imagenes/carrito1.png" />
+                  </image>
+               </ImageView>
+               <TextField fx:id="itemInput" onAction="#anadirProducto" prefHeight="33.0" prefWidth="197.0" promptText="Añade nuevos productos" style="-fx-background-color: transparent;" />
+            </children></HBox>
+          <Button fx:id="botonAnadir" alignment="CENTER" contentDisplay="CENTER" onAction="#anadirProducto" prefHeight="42.0" prefWidth="123.0" style="-fx-background-color: #43A047; -fx-background-radius: 25px;" text="Añadir" textFill="WHITE">
+            <font>
+               <Font name="Roboto" size="13.0" />
+            </font>
+            <VBox.margin>
+               <Insets top="10.0" />
+            </VBox.margin>
+         </Button>
+      </children>
+   </VBox>
+    <ScrollPane fitToWidth="true" prefHeight="234.0" prefWidth="300.0" style="-fx-background: #E0E0E0; -fx-background-color: #E0E0E0;">
+        <content>
+            <VBox fx:id="listaContenedor" spacing="10.0" style="-fx-background-color: #E0E0E0;">
+                <padding>
+                    <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                </padding>
+            </VBox>
+        </content>
+    </ScrollPane>
+    <VBox spacing="10.0" style="-fx-background-color: white; -fx-background-radius: 15; -fx-padding: 15;">
+        <children>
+            <HBox alignment="CENTER_LEFT" spacing="10">
+                <Label style="-fx-font-weight: bold; -fx-text-fill: #2E7D32;" text="Total de ítems:" />
+                <Label fx:id="lblTotalItems" text="0" />
+            </HBox>
+            <HBox alignment="CENTER_LEFT" spacing="10">
+                <Label style="-fx-font-weight: bold; -fx-text-fill: #2E7D32;" text="En el carrito:" />
+                <Label fx:id="lblTotalCarrito" text="0" />
+            </HBox>
+            <Button maxWidth="Infinity" onAction="#vaciarLista" style="-fx-background-color: #EF5350; -fx-text-fill: white; -fx-background-radius: 10;" text="Vaciar Lista" />
+        </children>
+        <VBox.margin>
+            <Insets top="10.0" />
+        </VBox.margin>
+    </VBox>
+</VBox>

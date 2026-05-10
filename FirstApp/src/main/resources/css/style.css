@@ -1,0 +1,132 @@
+/* Contenedor principal */
+.root {
+    -fx-font-family: "Roboto", "Segoe UI", sans-serif;
+    -fx-font-size: 20px;
+}
+
+/* Estilo para el botón Añadir */
+.button {
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #388E3C;
+}
+
+#botonAnadir {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-padding: 5 15 5 15;
+}
+
+/* Estilo para el ScrollPane */
+.scroll-pane {
+    -fx-background-color: #E0E0E0;
+    -fx-background: #E0E0E0; /* Esto cambia el color del contenido interno */
+    -fx-border-color: #BDBDBD;
+    -fx-border-width: 1px;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+}
+
+/* Ocultar las barras de scroll hasta que sean necesarias */
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+/* Estilos para la Lista de Productos Dinámica */
+
+/* Contenedor de cada fila (el HBox) */
+.fila-producto {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 15px; /* Bordes muy redondeados como el input */
+    -fx-padding: 8px 15px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.08), 5, 0, 0, 2); /* Sombra suave */
+    -fx-cursor: hand;
+}
+
+/* Efecto hover en la fila */
+.fila-producto:hover {
+    -fx-background-color: #F1F8E9;
+}
+
+/* Estilo para el CheckBox */
+.check-producto .box {
+    -fx-background-radius: 5px;
+    -fx-border-color: #A5D6A7;
+    -fx-border-radius: 5px;
+    -fx-background-color: white;
+}
+
+.check-producto:selected .box {
+    -fx-background-color: #4CAF50;
+    -fx-border-color: #4CAF50;
+}
+
+.check-producto:selected .mark {
+    -fx-background-color: white;
+}
+
+/* Estilo para el Label del nombre del producto */
+.label-producto-lista {
+    -fx-text-fill: #2E7D32;
+    -fx-font-size: 20px;
+    -fx-font-family: "Roboto", sans-serif;
+}
+
+/* Estilo para tachar el texto cuando está en el carrito */
+.producto-tachado {
+    -fx-text-fill: #9E9E9E;
+}
+
+.producto-tachado .text {
+    -fx-strikethrough: true;
+}
+
+/* Estilo para el Botón Eliminar (la X) */
+.boton-eliminar-item {
+    -fx-background-color: transparent;
+    -fx-text-fill: #EF5350;
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 5px;
+    -fx-cursor: hand;
+}
+
+.boton-eliminar-item:hover {
+    -fx-text-fill: #D32F2F; /* Rojo más oscuro al hover */
+    -fx-scale-x: 1.2;
+    -fx-scale-y: 1.2;
+}
+
+/* Efecto al pasar el ratón por encima de un producto */
+.label-producto:hover {
+    -fx-background-color: #F1F8E9;
+    -fx-cursor: hand;
+}
+
+/* Estilo para los números de los contadores */
+#lblTotalItems, #lblTotalCarrito {
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #43A047; /* El mismo verde del botón añadir */
+}
+
+/* El botón de vaciar con efecto hover */
+.button-vaciar {
+    -fx-cursor: hand;
+    -fx-transition: 0.3s;
+}
+
+.button-vaciar:hover {
+    -fx-background-color: #D32F2F;
+    -fx-scale-x: 1.02;
+}
+
+/* Estilo para el contenedor del resumen */
+.resumen-vbox {
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);
+    -fx-border-color: #A5D6A7;
+    -fx-border-width: 1px;
+    -fx-border-radius: 15px;
+}
